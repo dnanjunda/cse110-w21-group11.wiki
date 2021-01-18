@@ -29,3 +29,4 @@
 # Values: 
 [Enter something here]
 
+[Homepage](https://github.com/james-c-lars/Pomodoro-Timer/wiki)
