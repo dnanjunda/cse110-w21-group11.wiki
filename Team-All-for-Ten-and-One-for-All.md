@@ -1,5 +1,7 @@
 Roster: 
+
 Arela Ebbah -> [Enter Personal Github Page link here]
+
 Ashley Kou -> [Enter Personal Github Page link here]
 Brian Lin -> https://lin-ister.github.io/lin-ister.lab2.io/
 Dhanush Nanjunda -> [Enter Personal Github Page link here]
