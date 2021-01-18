@@ -1,4 +1,4 @@
-Roster: 
+# Roster: 
 
 Arela Ebbah -> [Enter Personal Github Page link here]
 
