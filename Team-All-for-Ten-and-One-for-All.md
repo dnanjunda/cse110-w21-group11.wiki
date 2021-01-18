@@ -10,7 +10,9 @@ Jamie Larsen -> [Enter Personal Github Page link here]
 Jonathan Moon -> [Enter Personal Github Page link here]
 Phuoc Tran -> [Enter Personal Github Page link here]
 
-# Theme/Brand: [Enter something here]
+# Theme/Brand: 
+[Enter something here]
 
-# Values: [Enter something here]
+# Values: 
+[Enter something here]
 
