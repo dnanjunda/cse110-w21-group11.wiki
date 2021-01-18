@@ -1,6 +1,6 @@
 # Roster: 
 
-Arela Ebbah -> [Enter Personal Github Page link here]
+Arela Ebbah &larr; [Enter Personal Github Page link here]
 
 Ashley Kou -> [Enter Personal Github Page link here]
 
