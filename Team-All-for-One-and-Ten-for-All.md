@@ -1,3 +1,4 @@
+# Navigation
 [Homepage](https://github.com/james-c-lars/Pomodoro-Timer/wiki)
 - [**1. Brief Overview of Team AOTA**](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
 
