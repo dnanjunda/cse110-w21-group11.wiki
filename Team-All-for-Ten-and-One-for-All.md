@@ -1,20 +1,20 @@
 # Roster: 
 
-Arela Ebbah &rarr; [Enter Personal Github Page link here]
+Arela Ebbah &rarr; <center> [Enter Personal Github Page link here]</center>
 
-Ashley Kou &rarr; [Enter Personal Github Page link here]
+Ashley Kou &rarr; <center>[Enter Personal Github Page link here]</center>
 
-Brian Lin &rarr; https://lin-ister.github.io/lin-ister.lab2.io/
+Brian Lin &rarr; <center> https://lin-ister.github.io/lin-ister.lab2.io/ </center>
 
-Dhanush Nanjunda &rarr; [Enter Personal Github Page link here]
+Dhanush Nanjunda &rarr; <center> [Enter Personal Github Page link here] </center>
 
-Ivan Luu &rarr; [Enter Personal Github Page link here]
+Ivan Luu &rarr; <center> [Enter Personal Github Page link here] </center>
 
-Jamie Larsen &rarr; [Enter Personal Github Page link here]
+Jamie Larsen &rarr; <center> [Enter Personal Github Page link here] </center>
 
-Jonathan Moon &rarr; [Enter Personal Github Page link here]
+Jonathan Moon &rarr; <center> [Enter Personal Github Page link here] </center>
 
-Phuoc Tran &rarr; [Enter Personal Github Page link here]
+Phuoc Tran &rarr; <center> [Enter Personal Github Page link here] </center>
 
 # Theme/Brand: 
 [Enter something here]
