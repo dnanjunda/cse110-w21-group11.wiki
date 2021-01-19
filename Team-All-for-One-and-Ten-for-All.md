@@ -17,8 +17,8 @@ https://arelae.github.io/UserPage/ </center></details>
 **Dhanush Nanjunda** <details> <p>[Enter Intro here]</p><center> 
 [Enter Personal Github Page link here] </center></details>
 
-**Ivan Luu** <details> <p>[Enter Intro here]</p><center> 
-[Enter Personal Github Page link here] </center></details>
+**Ivan Luu** <details> <p>Hello. My name is Ivan. I am a Computer Science Major and transfer student from Los Angeles.</p><center> 
+https://ivluu.github.io/ </center></details>
 
 **Jamie Larsen** <details> <p>[Enter Intro here]</p><center> 
 [Enter Personal Github Page link here] </center></details>
