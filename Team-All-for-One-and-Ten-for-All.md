@@ -31,12 +31,12 @@ https://james-c-lars.github.io/ </center></details>
 [&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All#navigation)
 
 # Theme/Brand: 
-[Enter something here]
+Many teams focus on building skills useful to completing the project, but our team has such a wide variety of skills we hardly need to! Some of the many skills our team brings to the table is card throwing, car modifying, gacha winning, and mastery over Codenames. With skills like these, it's obvious why our team is starting with a leg up on the competition.
 
 [&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All#navigation)
 
 # Values: 
-[Enter something here]
+We at _All for One and Ten for All_ value communication and teamwork, much like the three musketeers we're named after! We also value conflict resolution, though unlike the three musketeers, not with a sword.
 
 [&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All#navigation)
 
