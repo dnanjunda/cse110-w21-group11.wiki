@@ -20,7 +20,7 @@
 **Jamie Larsen** &darr; <p>[Enter Intro here]</p><center> 
 [Enter Personal Github Page link here] </center>
 
-**Jonathan Moon** &darr; <p>[Hi! My name is Jonathan Moon and I'm a 3rd year computer science major from the OC area.]</p><center> https://jonjhmoon.github.io/110lab2/ </center>
+**Jonathan Moon** &darr; <p>Hi! My name is Jonathan Moon and I'm a 3rd year computer science major from the OC area.</p><center> https://jonjhmoon.github.io/110lab2/ </center>
 
 **Phuoc Tran** &darr; <p>[Enter Intro here]</p><center> 
 [Enter Personal Github Page link here] </center>
