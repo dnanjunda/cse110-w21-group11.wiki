@@ -7,8 +7,8 @@
 **Arela Ebbah** &darr; <p>[Enter Intro here]</p>
 <center> [Enter Personal Github Page link here] </center>
 
-**Ashley Kou** &darr; <p>[Enter Intro here]</p>
-<center> [Enter Personal Github Page link here] </center>
+**Ashley Kou** &darr; <p>Hi! My name is Ashley. I am a second-year Computer Science major from the LA area!</p>
+<center> https://ashk233.github.io/cse110lab2/ </center>
 
 **Brian Lin** &darr; <p>Hi everyone! My name is Brian. I am a 4th year Computer Science undergraduate who transferred from the Los Angeles area.</p><center> https://lin-ister.github.io/lin-ister.lab2.io/ </center>
 
