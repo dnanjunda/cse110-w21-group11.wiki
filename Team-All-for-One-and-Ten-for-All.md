@@ -7,23 +7,23 @@
 **Arela Ebbah** <details> <p>[Enter Intro here]</p><center>
 [Enter Personal Github Page link here] </center></details>
 
-**Ashley Kou** &darr; <p>Hi! My name is Ashley. I am a second-year Computer Science major from the LA area!</p><center> https://ashk233.github.io/cse110lab2/ </center>
+**Ashley Kou** <details> <p>Hi! My name is Ashley. I am a second-year Computer Science major from the LA area!</p><center> https://ashk233.github.io/cse110lab2/ </center></details>
 
-**Brian Lin** &darr; <p>Hi everyone! My name is Brian. I am a 4th year Computer Science undergraduate who transferred from the Los Angeles area.</p><center> https://lin-ister.github.io/lin-ister.lab2.io/ </center>
+**Brian Lin** <details> <p>Hi everyone! My name is Brian. I am a 4th year Computer Science undergraduate who transferred from the Los Angeles area.</p><center> https://lin-ister.github.io/lin-ister.lab2.io/ </center></details>
 
-**Dhanush Nanjunda** &darr; <p>[Enter Intro here]</p><center> 
-[Enter Personal Github Page link here] </center>
+**Dhanush Nanjunda** <details> <p>[Enter Intro here]</p><center> 
+[Enter Personal Github Page link here] </center></details>
 
-**Ivan Luu** &darr; <p>[Enter Intro here]</p><center> 
-[Enter Personal Github Page link here] </center>
+**Ivan Luu** <details> <p>[Enter Intro here]</p><center> 
+[Enter Personal Github Page link here] </center></details>
 
-**Jamie Larsen** &darr; <p>[Enter Intro here]</p><center> 
-[Enter Personal Github Page link here] </center>
+**Jamie Larsen** <details> <p>[Enter Intro here]</p><center> 
+[Enter Personal Github Page link here] </center></details>
 
-**Jonathan Moon** &darr; <p>Hi! My name is Jonathan Moon and I'm a 3rd year computer science major from the OC area.</p><center> https://jonjhmoon.github.io/110lab2/ </center>
+**Jonathan Moon** <details> <p>Hi! My name is Jonathan Moon and I'm a 3rd year computer science major from the OC area.</p><center> https://jonjhmoon.github.io/110lab2/ </center></details>
 
-**Phuoc Tran** &darr; <p>[Enter Intro here]</p><center> 
-[Enter Personal Github Page link here] </center>
+**Phuoc Tran** <details> <p>[Enter Intro here]</p><center> 
+[Enter Personal Github Page link here] </center></details>
 
 # Theme/Brand: 
 [Enter something here]
