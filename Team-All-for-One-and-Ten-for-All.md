@@ -20,8 +20,8 @@ https://arelae.github.io/UserPage/ </center></details>
 **Ivan Luu** <details> <p>Hello. My name is Ivan. I am a Computer Science Major and transfer student from Los Angeles.</p><center> 
 https://ivluu.github.io/ </center></details>
 
-**Jamie Larsen** <details> <p>[Hi! I'm Jamie, one of the team leads of AOTA. I love reading. My favorite series has to be Brandon Sanderson's Stormlight Archive. I also enjoy playing chess, and messing around in the Python interpreter (function decorators are crazy!).]</p><center> 
-[https://james-c-lars.github.io/] </center></details>
+**Jamie Larsen** <details> <p>Hi! I'm Jamie, one of the team leads of AOTA. I love reading. My favorite series has to be Brandon Sanderson's Stormlight Archive. I also enjoy playing chess, and messing around in the Python interpreter (function decorators are crazy!).</p><center> 
+https://james-c-lars.github.io/ </center></details>
 
 **Jonathan Moon** <details> <p>Hi! My name is Jonathan Moon and I'm a 3rd year computer science major from the OC area.</p><center> https://jonjhmoon.github.io/110lab2/ </center></details>
 
