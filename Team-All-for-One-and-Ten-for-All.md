@@ -27,10 +27,19 @@
 **Phuoc Tran** <details> <p>[Enter Intro here]</p><center> 
 [Enter Personal Github Page link here] </center></details>
 
+[&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
+
 # Theme/Brand: 
 [Enter something here]
 
+[&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
+
 # Values: 
 [Enter something here]
+
+[&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
+
+
+[&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
 
 [_Homepage_](https://github.com/james-c-lars/Pomodoro-Timer/wiki)
