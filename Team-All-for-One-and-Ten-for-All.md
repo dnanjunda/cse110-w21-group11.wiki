@@ -40,6 +40,4 @@
 [&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
 
 
-[&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
-
 [_Homepage_](https://github.com/james-c-lars/Pomodoro-Timer/wiki)
