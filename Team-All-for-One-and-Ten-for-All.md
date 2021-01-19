@@ -4,8 +4,8 @@
 
 # Roster: 
 
-**Arela Ebbah** &darr; <p>[Enter Intro here]</p><center>
-[Enter Personal Github Page link here] </center>
+**Arela Ebbah** &darr; <p>[Enter Intro here]</p><details><center>
+[Enter Personal Github Page link here] </center></details>
 
 **Ashley Kou** &darr; <p>Hi! My name is Ashley. I am a second-year Computer Science major from the LA area!</p><center> https://ashk233.github.io/cse110lab2/ </center>
 
