@@ -2,6 +2,8 @@
 [Homepage](https://github.com/james-c-lars/Pomodoro-Timer/wiki)
 - [**1. Brief Overview of Team AOTA**](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All)
   - [Roster](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All#roster)
+  - [Theme/Brand](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All#themebrand)
+  - [Values](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All#values)
 - test
 
 # Roster: 
