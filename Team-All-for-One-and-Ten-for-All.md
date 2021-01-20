@@ -25,7 +25,7 @@ https://james-c-lars.github.io/ </center></details>
 
 **Jonathan Moon** <details> <p>Hi! My name is Jonathan Moon and I'm a 3rd year computer science major from the OC area.</p><center> https://jonjhmoon.github.io/110lab2/ </center></details>
 
-**Phuoc Tran** <details> <p>[Enter Intro here]</p><center> 
+**Haley (Phuoc) Tran** <details> <p>[Enter Intro here]</p><center> 
 [Enter Personal Github Page link here] </center></details>
 
 [&uarr;](https://github.com/james-c-lars/Pomodoro-Timer/wiki/Team-All-for-One-and-Ten-for-All#navigation)
