@@ -14,8 +14,7 @@ https://arelae.github.io/UserPage/ </center></details>
 
 **Brian Lin** <details> <p>Hi everyone! My name is Brian. I am a 4th year Computer Science undergraduate who transferred from the Los Angeles area.</p><center> https://lin-ister.github.io/lin-ister.lab2.io/ </center></details>
 
-**Dhanush Nanjunda** <details> <p>[Enter Intro here]</p><center> 
-[Enter Personal Github Page link here] </center></details>
+**Dhanush Nanjunda** <details> <p>Hi! I'm Dhanush, one of the leads on this team. I'm a 2nd year Computer Science major from the Bay Area. Something I enjoy doing is watching and playing sports.</p><center> https://dnanjunda.github.io/ </center></details>
 
 **Ivan Luu** <details> <p>Hello. My name is Ivan. I am a Computer Science Major and transfer student from Los Angeles.</p><center> 
 https://ivluu.github.io/ </center></details>
