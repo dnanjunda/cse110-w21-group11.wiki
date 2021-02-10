@@ -1,4 +1,5 @@
 [Video Demonstration](zoom_1.mp4)
+[Diagram](pipeline.drawio.png)
 
 Currently, our CI/CD pipeline only has linting and code style enforcement. These were achieved using ESLint, stylelint, and prettier. We plan on adding more ideas to our pipeline as we progress through the project.
 
