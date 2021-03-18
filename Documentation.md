@@ -1,7 +1,7 @@
 <h1 class="page-title">Global</h1>
-<h3 class="subsection-title">Methods</h3>
+<h2 class="subsection-title">Methods</h2>
 
-<h4 class="name" id="addTask"><span class="type-signature"></span>addTask<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="addTask"><span class="type-signature"></span>addTask<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     Add a new task into the list.
 </div>
@@ -12,7 +12,7 @@
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="canChangeTask"><span class="type-signature"></span>canChangeTask<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="canChangeTask"><span class="type-signature"></span>canChangeTask<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     canChangeTask is for use by stats.js to determine whether now is an appropriate time to change what task the user is working on
 </div>
@@ -23,7 +23,7 @@
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="clearList"><span class="type-signature"></span>clearList<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="clearList"><span class="type-signature"></span>clearList<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     Clear the current task list.
 </div>
@@ -34,7 +34,7 @@
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="completedTask"><span class="type-signature"></span>completedTask<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="completedTask"><span class="type-signature"></span>completedTask<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     call when timer done
 </div>
@@ -45,7 +45,7 @@
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="decrement"><span class="type-signature"></span>decrement<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="decrement"><span class="type-signature"></span>decrement<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     Decrement pomos by 1 when plus button is pressed.
 </div>
@@ -56,7 +56,7 @@
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="increment"><span class="type-signature"></span>increment<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="increment"><span class="type-signature"></span>increment<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     Increment pomos by 1 when plus button is pressed.
 </div>
@@ -67,7 +67,7 @@
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="isTaskSelected"><span class="type-signature"></span>isTaskSelected<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="isTaskSelected"><span class="type-signature"></span>isTaskSelected<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     select task or start timer
 </div>
@@ -78,7 +78,7 @@
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="minuteChange"><span class="type-signature"></span>minuteChange<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="minuteChange"><span class="type-signature"></span>minuteChange<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     Updating the timer when the userMins element in the settings menu changes.
 Prevents leading zeroes in the input field.
@@ -90,7 +90,7 @@ Prevents leading zeroes in the input field.
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="resetButton"><span class="type-signature"></span>resetButton<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="resetButton"><span class="type-signature"></span>resetButton<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     resetButton is called by the reset button on the page. This button resets how much time is left on the timer to a non break amount.
 </div>
@@ -101,7 +101,7 @@ Prevents leading zeroes in the input field.
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="resetPomos"><span class="type-signature"></span>resetPomos<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="resetPomos"><span class="type-signature"></span>resetPomos<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     resetPomo is for use by Jest to reset the number of pomos completed
 </div>
@@ -112,7 +112,7 @@ Prevents leading zeroes in the input field.
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="scrollFunction"><span class="type-signature"></span>scrollFunction<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="scrollFunction"><span class="type-signature"></span>scrollFunction<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     Display scroll button if page is at the top
 </div>
@@ -123,7 +123,7 @@ Prevents leading zeroes in the input field.
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="secondChange"><span class="type-signature"></span>secondChange<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="secondChange"><span class="type-signature"></span>secondChange<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     Updating timer when the userSecs element in the settings menu changes.
 Prevents leading zeroes in the input field.
@@ -135,7 +135,7 @@ Prevents leading zeroes in the input field.
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="selectTask"><span class="type-signature"></span>selectTask<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="selectTask"><span class="type-signature"></span>selectTask<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     store incomplete tasks
 </div>
@@ -146,7 +146,7 @@ Prevents leading zeroes in the input field.
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="sound"><span class="type-signature"></span>sound<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="sound"><span class="type-signature"></span>sound<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     This function begins playing the audio associated with the alarm. It sets the audio's volume, as well as which sound will be played.
 It also adds a function to the start/stop button and reset button to stop the audio clip when pressed, otherwise it will continue on a loop.
@@ -158,7 +158,7 @@ It also adds a function to the start/stop button and reset button to stop the au
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="startButton"><span class="type-signature"></span>startButton<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="startButton"><span class="type-signature"></span>startButton<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     This function implements the functionality of the start button. It sets the timer back to the full time, starts calling timeAdvance on an interval of one second,
 and transforms the start button into a stop button by changing its color, text, and associated function (startButton() -> stopButton()).
@@ -170,7 +170,7 @@ and transforms the start button into a stop button by changing its color, text, 
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="stopButton"><span class="type-signature"></span>stopButton<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="stopButton"><span class="type-signature"></span>stopButton<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     This function implements the functionality of the stop button. It stops calling timeAdvance every second, and transforms the stop button into a start button
 by changing its color, text, and associated function (stopButton() -> startButton()).
@@ -182,7 +182,7 @@ by changing its color, text, and associated function (stopButton() -> startButto
     </li></ul></dd>
 </dl>
 
-<h4 class="name" id="timeAdvance"><span class="type-signature"></span>timeAdvance<span class="signature">()</span><span class="type-signature"></span></h4>
+<h3 class="name" id="timeAdvance"><span class="type-signature"></span>timeAdvance<span class="signature">()</span><span class="type-signature"></span></h3>
 <div class="description">
     This function advances time by one second. It will be called on a one second interval while the timer is running.
 </div>
