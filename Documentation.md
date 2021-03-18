@@ -8,7 +8,7 @@
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="list-btns.js.html">list-btns.js</a>, <a href="list-btns.js.html#line29">line 29</a>
+        <a href="">list-btns.js</a>, <a href="">line 29</a>
     </li></ul></dd>
 </dl>
 
@@ -19,7 +19,7 @@
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line181">line 181</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 181</a>
     </li></ul></dd>
 </dl>
 
@@ -30,7 +30,7 @@
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="list-btns.js.html">list-btns.js</a>, <a href="list-btns.js.html#line61">line 61</a>
+        <a href="">list-btns.js</a>, <a href="">line 61</a>
     </li></ul></dd>
 </dl>
 
@@ -41,7 +41,7 @@
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_stats.js.html">scripts/stats.js</a>, <a href="scripts_stats.js.html#line80">line 80</a>
+        <a href="">scripts/stats.js</a>, <a href="">line 80</a>
     </li></ul></dd>
 </dl>
 
@@ -52,7 +52,7 @@
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="list-btns.js.html">list-btns.js</a>, <a href="list-btns.js.html#line86">line 86</a>
+        <a href="">list-btns.js</a>, <a href="">line 86</a>
     </li></ul></dd>
 </dl>
 
@@ -63,7 +63,7 @@
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="list-btns.js.html">list-btns.js</a>, <a href="list-btns.js.html#line77">line 77</a>
+        <a href="">list-btns.js</a>, <a href="">line 77</a>
     </li></ul></dd>
 </dl>
 
@@ -74,7 +74,7 @@
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_stats.js.html">scripts/stats.js</a>, <a href="scripts_stats.js.html#line47">line 47</a>
+        <a href="">scripts/stats.js</a>, <a href="">line 47</a>
     </li></ul></dd>
 </dl>
 
@@ -86,7 +86,7 @@ Prevents leading zeroes in the input field.
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line308">line 308</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 308</a>
     </li></ul></dd>
 </dl>
 
@@ -97,7 +97,7 @@ Prevents leading zeroes in the input field.
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line151">line 151</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 151</a>
     </li></ul></dd>
 </dl>
 
@@ -108,7 +108,7 @@ Prevents leading zeroes in the input field.
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line173">line 173</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 173</a>
     </li></ul></dd>
 </dl>
 
@@ -119,7 +119,7 @@ Prevents leading zeroes in the input field.
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="list-btns.js.html">list-btns.js</a>, <a href="list-btns.js.html#line100">line 100</a>
+        <a href="">list-btns.js</a>, <a href="">line 100</a>
     </li></ul></dd>
 </dl>
 
@@ -131,7 +131,7 @@ Prevents leading zeroes in the input field.
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line345">line 345</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 345</a>
     </li></ul></dd>
 </dl>
 
@@ -142,7 +142,7 @@ Prevents leading zeroes in the input field.
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_stats.js.html">scripts/stats.js</a>, <a href="scripts_stats.js.html#line63">line 63</a>
+        <a href="">scripts/stats.js</a>, <a href="">line 63</a>
     </li></ul></dd>
 </dl>
 
@@ -154,7 +154,7 @@ It also adds a function to the start/stop button and reset button to stop the au
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line400">line 400</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 400</a>
     </li></ul></dd>
 </dl>
 
@@ -166,7 +166,7 @@ and transforms the start button into a stop button by changing its color, text, 
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line108">line 108</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 108</a>
     </li></ul></dd>
 </dl>
 
@@ -178,7 +178,7 @@ by changing its color, text, and associated function (stopButton() -> startButto
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line126">line 126</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 126</a>
     </li></ul></dd>
 </dl>
 
@@ -189,7 +189,7 @@ by changing its color, text, and associated function (stopButton() -> startButto
 <dl class="details">
     <dt class="tag-source">Source:</dt>
     <dd class="tag-source"><ul class="dummy"><li>
-        <a href="scripts_settings.js.html">scripts/settings.js</a>, <a href="scripts_settings.js.html#line19">line 19</a>
+        <a href="">scripts/settings.js</a>, <a href="">line 19</a>
     </li></ul></dd>
 </dl>
 
